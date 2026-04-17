@@ -35,10 +35,16 @@
 
 
 ##  GitHub Stats
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Nirod2004&show_icons=true&theme=tokyonight" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Nirod2004&theme=tokyonight" />
-</p>
+<table align="center" width="100%">
+  <tr>
+    <td align="left">
+      <img src="https://github-readme-stats.vercel.app/api?username=Nirod2004&show_icons=true&theme=tokyonight" height="200"/>
+    </td>
+    <td align="right">
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nirod2004&theme=tokyonight" height="200"/>
+    </td>
+  </tr>
+</table>
   
 
 ---
